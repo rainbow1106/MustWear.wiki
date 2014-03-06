@@ -1,12 +1,8 @@
-
-***ghjgkj
-
-
-==object==
+## object
 웹서비스에서 해당id로 데이터를 조회해 가공, 페이지를 구성 테스트
 
 ----
-==format==
+## format
 
 {
 
@@ -24,11 +20,11 @@ success:function(data) //json 가공해서 페이지 구성해서 이쁘게 출�
 
 
 ----           
-==json form==
+##json form
 
 ----
 
-ex)
+### ex)
 
 {
 
