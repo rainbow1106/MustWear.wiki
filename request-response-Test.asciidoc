@@ -1,0 +1,34 @@
+
+object
+
+웹서비스에서 해당id로 데이터를 조회해 가공, 페이지를 구성 테스트
+
+
+format
+
+url : "http://www.finfra.com/~tv11/sample.php"
+dataType: 'json',
+type: 'get',
+data: tId,
+success:function(data){
+                       //json 가공해서 페이지 구성해서 이쁘게 출력하고 쿵짝쿵짝 
+
+                       }
+
+
+
+json form
+
+ex)
+{
+    tid: 11,
+    tname: "곰돌이티",
+    sex : "F",
+    tmax : 3,
+    tmin : 0,
+    style: 'casual',
+    price: 30000,
+    size:"S"
+    url_1 : 'http://www.clothshop.com',
+    url_2 : "finfra.com/~tv3/c11.png"
+}
