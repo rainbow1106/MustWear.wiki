@@ -1,3 +1,4 @@
+### 상의에 대한 상세보기만 가능 ->하의도 되게해야됨 (테이블명, bid,bname)적용
 ```<?php
 //print $_GET["tId"];
 $con=mysql_connect("localhost","tv11","imtv11");
@@ -26,4 +27,3 @@ if($row = mysql_fetch_array($result)){
 echo "". json_encode($resultArray,JSON_UNESCAPED_UNICODE) . "";
 mysql_close($con);
 ?>```
-### 상의에 대한 상세보기만 가능 ->하의도 되게해야됨 (테이블명, bid,bname)적용
