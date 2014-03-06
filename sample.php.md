@@ -1,3 +1,4 @@
+<file php myexample.php>
 <?php
 //print $_GET["tId"];
 $con=mysql_connect("localhost","tv11","imtv11");
@@ -27,5 +28,6 @@ echo "". json_encode($resultArray,JSON_UNESCAPED_UNICODE) . "";
 mysql_close($con);
 
 ?>
+</file>
 
 # 상의에 대한 상세보기만 가능 ->하의도 되게해야됨 (테이블명, bid,bname)적용
