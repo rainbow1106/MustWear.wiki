@@ -15,3 +15,5 @@ UPDATE codyset SET csname=".get["csName"]";
 DELETE FROM codyset WHERE csid=".get["csId"].";
 DELETE FROM ccgrp WHERE csid=".get["csId"].";
 ```
+
+### 상세보기html에서 뒤로가기 눌렀을때 기존 정보유지 하기
