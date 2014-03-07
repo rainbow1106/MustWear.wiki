@@ -27,4 +27,5 @@ if($row = mysql_fetch_array($result)){
 }
 echo "". json_encode($resultArray,JSON_UNESCAPED_UNICODE) . "";
 mysql_close($con);
-?>```
+?>
+```
