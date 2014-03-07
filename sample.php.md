@@ -1,4 +1,3 @@
-
 ```php
 <?php
 //print $_GET["tId"];
@@ -30,8 +29,11 @@ if($row = mysql_fetch_array($result)){
 	$resultArray["detail"]["style"]=$row["style"];
 	$resultArray["detail"]["price"]=$row["price"];
 	$resultArray["detail"]["size"]=$row["size"];
-	$resultArray["detail"]["url_1"]=$row["url_1"];
-	$resultArray["detail"]["url_2"]=$row["url_2"];
+	$resultArray["detail"]["t_url_1"]=$row["t_url_1"];
+	$resultArray["detail"]["t_url_2"]=$row["t_url_2"];
+	$resultArray["detail"]["b_url_1"]=$row["b_url_1"];
+	$resultArray["detail"]["b_url_2"]=$row["b_url_2"];
+}
 }
 echo "". json_encode($resultArray,JSON_UNESCAPED_UNICODE) . "";
 mysql_close($con);
