@@ -1,3 +1,4 @@
+### CRUD 예상 SQL문
 ```sql
 -- 코디등록
 INSERT INTO codyset(tid,bid,csname) VALUES (".get["tId"].",".get["bId"].",'".get["csName"]."');
