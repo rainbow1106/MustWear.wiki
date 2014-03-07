@@ -2,8 +2,14 @@
 ```php
 <?php
 //print $_GET["tId"];
-$con=mysql_connect("localhost","tv11","imtv11");
+if($_GET["tId"] != NULL){
 $sql = "select * from top where tid=".$_GET["tId"].""; // ".$_GET["tId"]."";
+
+}else{
+$sql = "select * from bot where bid=".$_GET["bId"].""; // ".$_GET["tId"]."";
+
+}
+$con=mysql_connect("localhost","tv11","imtv11");
 // Check connection
 if (!$con)
   {
@@ -13,19 +19,22 @@ mysql_select_db("tv11", $con);
 $result = mysql_query($sql);
 $resultArray = array();
 if($row = mysql_fetch_array($result)){
-	$resultArray["detailTop"]=array();
-	$resultArray["detailTop"]["tid"]=$row["tid"];
-	$resultArray["detailTop"]["tname"]=$row["tname"];
-	$resultArray["detailTop"]["sex"]=$row["sex"];
-	$resultArray["detailTop"]["tmn"]=$row["tmn"];
-	$resultArray["detailTop"]["tmx"]=$row["tmx"];
-	$resultArray["detailTop"]["style"]=$row["style"];
-	$resultArray["detailTop"]["price"]=$row["price"];
-	$resultArray["detailTop"]["size"]=$row["size"];
-	$resultArray["detailTop"]["url_1"]=$row["url_1"];
-	$resultArray["detailTop"]["url_2"]=$row["url_2"];
+	$resultArray["detail"]=array();
+	$resultArray["detail"]["tid"]=$row["tid"];
+	$resultArray["detail"]["bid"]=$row["bid"];
+	$resultArray["detail"]["tname"]=$row["tname"];
+	$resultArray["detail"]["bname"]=$row["bname"];
+	$resultArray["detail"]["sex"]=$row["sex"];
+	$resultArray["detail"]["tmn"]=$row["tmn"];
+	$resultArray["detail"]["tmx"]=$row["tmx"];
+	$resultArray["detail"]["style"]=$row["style"];
+	$resultArray["detail"]["price"]=$row["price"];
+	$resultArray["detail"]["size"]=$row["size"];
+	$resultArray["detail"]["url_1"]=$row["url_1"];
+	$resultArray["detail"]["url_2"]=$row["url_2"];
 }
 echo "". json_encode($resultArray,JSON_UNESCAPED_UNICODE) . "";
 mysql_close($con);
+
 ?>
 ```
