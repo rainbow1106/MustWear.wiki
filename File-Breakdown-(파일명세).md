@@ -9,7 +9,10 @@ Detail.html|선택된 의류의 상세정보를 보여주는 페이지|
 Purchase.html|구매를 진행시키는 페이지|
 Login.php|로그인php|
 Register.php|계정등록php|
-Recommend.php|조건을 가지고 DB에서 의류정보를 가져와 전달해주는 php|
-detailView.php|의류아이디를 DB에서 조회하여 상세정보를 전달해주는 php|
-Closet.php|옷장관리(추가, 조회, 수정, 삭제) php|
-codiSet.php|코디셋 관리(추가, 조회, 수정, 삭제) php|
+Recommend.php|조건을 가지고 DB에서 의류정보를 가져와 전달해주는 php|sex, style
+detail.php|의류아이디를 DB에서 조회하여 상세정보를 전달해주는 php|tId, bId
+Closet.php|옷장조회 php|
+clothes.php|코디셋 조회 php|csId
+ins_cody.php|코디셋 추가. php|tId, bId, csName,cId
+mod_cody.php|코디셋 수정 php|csName,csId
+del_cody.php|코디셋 제거 php|csId
